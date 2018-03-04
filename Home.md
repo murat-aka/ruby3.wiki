@@ -1,9 +1,14 @@
 Welcome to the ruby3 wiki!
 
-[Screenshots](https://www.railstutorial.org/book/static_pages#sec-custom_static_pages)
+# Ruby on Rails Tutorial
+## Learn Web Development with Rails
+### Michael Hartl
 
-### commits
+https://www.railstutorial.org/book
 
+## Chapter 3: Mostly static pages
+
+### Commits
 
 [**Add Hello** - ](https://github.com/murat-aka/ruby3/commit/2b48df8f7dde5314485e50a2b28cc16a8e4b8946)
 [Section 3.1](https://www.railstutorial.org/book/static_pages#sec-sample_app_setup)
@@ -14,6 +19,7 @@ Welcome to the ruby3 wiki!
 [**Finish static pages** - ](https://github.com/murat-aka/ruby3/commit/08f2cba72642b669934d4ac96882d54c81c9d255)
 [Section 3.4.3](https://www.railstutorial.org/book/static_pages#sec-layouts_and_embedded_ruby)
 
+[Screenshots](https://www.railstutorial.org/book/static_pages#sec-custom_static_pages)
 
 ## 3.5.1 What we learned in this chapter
 * For a third time, we went through the full procedure of creating a new Rails application from scratch,
